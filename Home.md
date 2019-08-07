@@ -15,3 +15,4 @@ immersive audio dimension to typically silent text games.
 * [AudioGames.net](https://www.audiogames.net) - accessible games for all levels of sight
 * [VGMA](https://www.vgmusic.com) - Video Game Music Archive
 * [Considering the Standards Set](https://www.vgmusic.com/information/vgpaper3.html) by Daniel DeCastro
+* [Free SFX](https://www.freesfx.co.uk) - 4500+ sound effects, 850+ music tracks
