@@ -12,3 +12,4 @@ immersive audio dimension to typically silent text games.
 
 ### REFERENCES
 IEZA - a framework for game audio ([read more...](https://captivatingsound.com/ieza-framework-for-game-audio/))
+TiM - Tactile interactive Multimedia, games for children with visual impairment ([read more...](http://inova.snv.jussieu.fr/tim/))
