@@ -13,4 +13,5 @@ immersive audio dimension to typically silent text games.
 ### REFERENCES
 * IEZA - a framework for game audio ([read more...](https://captivatingsound.com/ieza-framework-for-game-audio/))
 * AudioGames - accessible games for all levels of sight ([read more...](https://www.audiogames.net))
+* VGMA - Video Game Music Archive ([read more...](https://www.vgmusic.com))
 
