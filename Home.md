@@ -11,7 +11,7 @@ General MIDI standard, in hopes of simplifying the process of adding an
 immersive audio dimension to typically silent text games.
 
 ### REFERENCES
-* IEZA - a framework for game audio ([read more...](https://captivatingsound.com/ieza-framework-for-game-audio/))
-* AudioGames - accessible games for all levels of sight ([read more...](https://www.audiogames.net))
-* VGMA - Video Game Music Archive ([read more...](https://www.vgmusic.com))
-* [Quality Video Game Music Scores, Considering the Standards Set, and Personal Reflections](https://www.vgmusic.com/information/vgpaper3.html) by Daniel DeCastro
+* [IEZA](https://captivatingsound.com/ieza-framework-for-game-audio/) - a framework for game audio
+* [AudioGames.net](https://www.audiogames.net) - accessible games for all levels of sight
+* [VGMA](https://www.vgmusic.com) - Video Game Music Archive
+* [Considering the Standards Set](https://www.vgmusic.com/information/vgpaper3.html) by Daniel DeCastro
